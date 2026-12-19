@@ -6,7 +6,7 @@ BadgeBeam watches the Dock badges you choose and lights up the edges of every di
 
 **[Download BadgeBeam 0.4.1 for Mac (DMG)](https://github.com/vipt/BadgeBeam/releases/download/v0.4.1/BadgeBeam-0.4.1-arm64.dmg)** · [Latest release and SHA-256](https://github.com/vipt/BadgeBeam/releases/latest)
 
-![BadgeBeam settings with two example apps in Japanese](docs/settings-ja.png)
+![BadgeBeam settings showing Mail and Messages with glow and sound alerts enabled for Mail](docs/settings-en.png)
 
 *Example settings with simulated badge values. The app supports Japanese and English.*
 
