@@ -20,7 +20,7 @@ The release build requires an Apple silicon Mac running macOS 14 or later. Quit 
 
 ## Build from source
 
-Use a Mac with Xcode 16 or later and Swift 6. There are no third-party dependencies. Run these commands at the repository root.
+The release was built with Xcode 26.4 and Swift 6.3. Select that toolchain to build from source. The app has no third-party dependencies. Run these commands at the repository root.
 
 ```sh
 swift test

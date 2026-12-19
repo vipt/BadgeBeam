@@ -4,11 +4,14 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: macos-15
+    runs-on: macos-26
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.4.app/Contents/Developer
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - run: xcodebuild -version && swift --version
       - run: swift test
       - run: Scripts/build.sh
       - run: codesign --verify --strict build/BadgeBeam.app
